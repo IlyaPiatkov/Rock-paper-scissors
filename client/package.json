@@ -17,7 +17,7 @@
     "axios": "^1.13.5",
     "browser-cookies": "^1.2.0",
     "http-proxy-middleware": "^2.0.6",
-    "i18next": "^19.3.4",
+    "i18next": "^27.2.12",
     "i18next-browser-languagedetector": "^4.0.2",
     "i18next-xhr-backend": "^3.2.2",
     "ramda": "^0.27.0",
