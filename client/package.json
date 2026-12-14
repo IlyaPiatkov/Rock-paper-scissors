@@ -58,7 +58,7 @@
     ]
   },
   "devDependencies": {
-    "gh-pages": "^2.2.0",
+    "gh-pages": "^5.0.0",
     "prettier": "1.19.1"
   },
   "homepage1": "https://ilyapiatkov.github.io/Rock-paper-scissors.github.io"
